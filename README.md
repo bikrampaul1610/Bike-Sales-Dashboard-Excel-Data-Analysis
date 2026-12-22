@@ -18,4 +18,4 @@ Find which customers are buying bikes, based on income, age bracket and commute 
 - Buyers lead for commutes of 0-1 and 2-5 miles.
 
 ## Tools
-Microsoft Excel
+Microsoft Excel, Data Visualisation, Business Analysis 
